@@ -31,5 +31,6 @@
 1. [How to Select Your First Programming Language](https://www.youtube.com/watch?v=2EaopRDxNrw) - 
 Treehouse
 1. [Which Programming Language Should I learn first](https://www.youtube.com/watch?v=YFmIE7B3Wbw) - Hitesh Choudhary
+1. [Which is the Best Programming Language to Learn First?](https://www.youtube.com/watch?v=XUDupRFg3Ug) - Navin Reddy
 1. [Which Programming Language to Learn?](https://www.youtube.com/watch?v=eedn5isRJsc) - Navin Reddy
 1. [Top 5 Programming Languages to learn in 2018](https://www.youtube.com/watch?v=5bm5tT0bN7c) - Hitesh Choudhary
