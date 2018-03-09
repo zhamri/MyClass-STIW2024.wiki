@@ -18,6 +18,7 @@
 1. [Programming Languages Used in Most Popular Websites](https://en.wikipedia.org/wiki/Programming_languages_used_in_most_popular_websites) - `Wikipedia`
 1. [The 2017 Top Programming Languages](https://spectrum.ieee.org/computing/software/the-2017-top-programming-languages) - `IEEE Spectrum`
 1. [Most in-demand Programming Languages](https://www.techrepublic.com/article/most-popular-programming-languages-is-java-having-a-comeback/) - `TechRepublic`
+1. [7 programming languages that every developer should learn in 2018](https://www.techrepublic.com/article/7-programming-languages-that-every-developer-should-learn-in-2018/?ftag=TREe09998f&bhid=25078857922713042623861847821545) - `TechRepublic`
 1. [Most Popular and Influential Programming Languages of 2018](https://stackify.com/popular-programming-languages-2018/)
 1. [10 Most Popular Programming Languages Today](https://www.inc.com/larry-kim/10-most-popular-programming-languages-today.html)
 1. [The 15 Most Popular Programming Languages](http://www.businessinsider.my/the-9-most-popular-programming-languages-according-to-the-facebook-for-programmers-2017-10/?r=US&IR=T) - `Business Insider Malaysia`
