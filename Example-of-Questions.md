@@ -5,10 +5,11 @@ Given the following statement of requirements for part of an online ticketing sy
 
 Online train booking system is a system that sells train tickets to a specific destination.  The process begins when the user access the system, a menu display of potential destinations is activated, along with a message to the user to select a destination. Users should select their destination and insert date of travel.  Once a destination has been selected, the system will display amount of charge and users are requested to input their credit card details. Its validity is checked and the user is then requested to input their required personal details including name, personal identification number, email address and phone number.  If one of the information is missing or incorrect format, system will prompt an error message. When the credit transaction has been successfully validated and personal details are completed, then the train ticket is issued.  Then the system will send a message via email and phone to alert the users about their travel details.
 
-
-1. Based on the given scenario, input personal details is one of the functional requirement.  Please identify others functional requirements of the system.
-1. Give TWO potential non-functional requirements for the system.
-1. Write user and system requirement for functional requirement of “input personal details”.
+<ol type="a">
+  <li>Based on the given scenario, input personal details is one of the functional requirement.  Please identify others functional requirements of the system.</li>
+  <li>Give TWO potential non-functional requirements for the system.</li>
+  <li>Write user and system requirement for functional requirement of “input personal details”.</li>
+</ol>
 
 ### Question 2
 
@@ -29,9 +30,11 @@ while (x <100) {
 p = true;
 ```
 
-1. Draw a control flow graph based on the given code.
-1. Determine the cyclomatic complexity value.
-1. Derive a set of basis path based on the value.
+<ol type="a">
+  <li>Draw a control flow graph based on the given code.</li>
+  <li>Determine the cyclomatic complexity value.</li>
+  <li>Derive a set of basis path based on the value.</li>
+</ol>
 
 ### Question 3
 
@@ -50,6 +53,8 @@ A software development project involves with 8 main activities (A -> H).  Table 
 |G|7| |
 |H|8|D, F|
 
-1. Based on the given information, draw the activity network of the project.
-1. Determine the critical path of the project.
-1. Due to uncertainty during the development, two activities which are D and E need some extension.  As a project manager, you need to revise the schedule and determine the maximum number of days for activity D and E can be delayed without interrupt the whole project.
+<ol type="a">
+  <li>Based on the given information, draw the activity network of the project.</li>
+  <li>Determine the critical path of the project.</li>
+  <li>Due to uncertainty during the development, two activities which are D and E need some extension.  As a project manager, you need to revise the schedule and determine the maximum number of days for activity D and E can be delayed without interrupt the whole project.</li>
+</ol>
