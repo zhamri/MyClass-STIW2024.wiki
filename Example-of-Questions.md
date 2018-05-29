@@ -1,3 +1,37 @@
+
+## SECTION A:
+
+1. There are two types of software product: generic and customized products.  Briefly describe the difference between these products.
+1. What is a software engineering code of ethics?
+1. Suggest the most appropriate generic software process model that might be used as a basis for managing the development of the following systems:
+   <ol type="a">
+      <li>An automatic train control system.</li>
+      <li>A portal for campus management system which consists of several sub systems.</li>
+      <li>A student account payment system that replaces an existing system.</li>
+    </ol>
+
+1. Describe TWO (2) reasons why incremental software development could be very effectively used for customers who do not have a clear idea about the systems needed and reducing risk of software failure.
+1. For what types of system are agile approaches to development particularly likely to be successful?
+1. Explain why it is important to make a distinction between developing the user requirements and developing system requirements in the requirements engineering process.
+1. Briefly explain why testing can only detect the presence of errors, not their absence.
+1. Briefly explain the different between regression testing and stress testing.
+1.	Briefly describe the role of project manager.
+1. What estimates have to be produced by software project managers?
+1. Give TWO strategies for software pricing and briefly explain one of the strategies.
+1. Briefly describe THREE main activities of quality management.
+1. Briefly describe the different between product and process standards that may be defined during the quality management process.
+1. Describe the meaning of application security engineering.
+1. Explain how the complementary strategies of resistance, recognition and recovery may be used to enhance the survivability of a system.
+1. Describe the role of a change control board or product development group.
+1. Briefly describe the difference between a system version and a system release.
+1. Give TWO factors that affect software product quality?
+1. Give a reason why software system that is used in a real-world environment must change or become progressively less useful.
+1. Three main types of software maintenance are corrective, adaptive and perfective. Describe each of these type.
+
+
+
+
+---
 ## SECTION B:
 ### Question 1
 
